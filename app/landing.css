@@ -1,0 +1,44 @@
+.site-footer {
+  background: var(--bg);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+  padding: 38px 0 44px;
+  font-family: var(--sans);
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 6.95vw, 120px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.f-brand {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.f-links {
+  display: flex;
+  gap: 24px;
+}
+
+.f-links a {
+  font-size: 14px;
+  color: var(--mute);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+
+.f-links a:hover {
+  color: var(--ink);
+}
+
+.f-meta {
+  font-size: 13px;
+  color: var(--mute);
+}
